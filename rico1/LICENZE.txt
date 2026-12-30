@@ -1,0 +1,3 @@
+model.onnx: DINOv2-small, Meta AI, Apache License 2.0 (https://huggingface.co/facebook/dinov2-small)
+ort*: ONNX Runtime Web, Microsoft, MIT License
+testa.bin: classificatore addestrato su foto iNaturalist con licenza CC0, CC BY, CC BY-NC

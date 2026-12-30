@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Pesca Tenerife</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06303d"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--deep:#06303d;--sea:#0b5a6b;--ink:#0c2329;--mut:#4a6167;--line:#dbe5e7;--soft:#edf4f5;--hot:#ff5a36;--ok:#0d7a45;--mid:#a86200;--bad:#c01f2b;--na:#5a6a6e}
+*{box-sizing:border-box;min-width:0}html{background:var(--deep)}
+body{margin:0;color:var(--ink);font:17px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+button,a.b,select,input{font:inherit;color:inherit;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:#fff;padding:8px 14px;font-weight:650;cursor:pointer}
+a.b{display:flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}.w{width:100%}
+.p{background:var(--hot);border-color:var(--hot);color:#fff}.p.dk{background:var(--sea);border-color:var(--sea)}
+:focus-visible{outline:3px solid #ffc53d;outline-offset:2px}h1,h2,h3,p{margin:0}h2{font-size:25px;line-height:1.15;letter-spacing:-.01em}h3{font-size:18px;margin:24px 0 8px}p+p{margin-top:8px}
+.top{position:absolute;inset:0 0 auto;z-index:4;display:flex;gap:8px;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;color:#fff;max-width:760px;margin:auto}
+.top h1{flex:1;font-size:21px;text-shadow:0 1px 8px #0009}.top button,.top a{min-height:42px;padding:4px 13px;border:0;background:#0009;color:#fff;font-size:15px;border-radius:21px}.top a{background:var(--bad)}
+.hero{position:relative;height:min(58vh,520px);overflow:hidden;background:var(--deep);touch-action:none;cursor:grab}.hero .im{position:absolute;left:0;top:0;transform-origin:0 0;background-size:100% 100%}
+.pin{position:absolute;transform:translate(-50%,-50%);min-width:44px;min-height:44px;height:44px;padding:0 6px;border-radius:22px;border:2.5px solid #fff;color:#fff;font-size:15px;font-weight:750;box-shadow:0 3px 10px #0008;z-index:2}.pin.gr{border-style:double;border-width:5px}.me{position:absolute;width:18px;height:18px;margin:-9px;border-radius:50%;background:#2f8cff;border:3px solid #fff;box-shadow:0 0 0 7px #2f8cff44;z-index:3;pointer-events:none}
+.k-ok{background:var(--ok)}.k-mid{background:var(--mid)}.k-bad{background:var(--bad)}.k-na{background:var(--na)}
+.zm{position:absolute;right:12px;bottom:36px;z-index:3;display:grid;gap:6px}.zm button{width:46px;padding:0;border:0;background:#fffe;font-size:22px}
+.sheet{position:relative;z-index:3;margin:-24px auto 0;background:#fff;border-radius:26px 26px 0 0;padding:18px 16px calc(30px + env(safe-area-inset-bottom));max-width:760px;min-height:50vh}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 8px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;border-radius:24px;background:var(--soft);border-color:var(--soft);padding:6px 16px}.chips [aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.chips.sm button{min-height:44px;font-size:15px}.s{font-size:15px;color:var(--mut)}
+.best{display:block;width:100%;text-align:left;padding:0;border:0;border-radius:20px;overflow:hidden;color:#fff;background:var(--deep);position:relative;margin:12px 0 6px;min-height:190px}.best img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72}.best div{position:relative;padding:92px 16px 14px;background:linear-gradient(#06303d00,#06303df2 62%)}.best b{display:block;font-size:24px;line-height:1.15}
+.card{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0;font-weight:400}.card img{width:76px;height:76px;border-radius:16px;object-fit:cover;background:var(--soft)}.card b{font-size:18px;line-height:1.2;display:block}
+.ring{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-weight:750;font-size:16px;position:relative;background:conic-gradient(var(--c) calc(var(--v)*1%),#dfe8ea 0)}.ring::before{content:"";position:absolute;inset:6px;border-radius:50%;background:#fff}.ring span{position:relative}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}.lab{font-size:14px;font-weight:650;border-radius:8px;padding:1px 8px;background:var(--soft);display:inline-block;margin:4px 4px 0 0}.lab.r{background:#fde4e2;color:#8c1019}
+.v{border-radius:18px;padding:14px 16px;color:#fff;margin:12px 0}.v b{display:block;font-size:22px;line-height:1.2}
+.seg{display:flex;background:var(--soft);border-radius:16px;padding:4px;margin:14px 0}.seg button{flex:1;border:0;background:none;padding:6px 2px;font-size:15px;min-height:44px}.seg [aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #0003}
+.map{position:relative;height:min(50vh,420px);overflow:hidden;border-radius:20px;background:#123}canvas{width:100%;height:100%;display:block}
+.nav{display:flex;align-items:center;gap:16px;margin:12px 0}.nav svg{width:74px;height:74px;flex:none}.nav strong{font-size:30px;display:block;line-height:1.05}
+dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:12px 0}dt{color:var(--mut)}dd{margin:0;font-weight:650}ul{padding-left:20px;margin:8px 0}li{margin:7px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.row>*{flex:1 1 140px}.big{font-size:46px;font-weight:750;font-variant-numeric:tabular-nums}
+.pr{display:flex;height:60px;align-items:flex-end;gap:0;margin:8px 0}.demo{position:sticky;top:0;z-index:9;background:#ffd23f;color:#000;text-align:center;font-weight:700;padding:6px}.steps{font-weight:700;color:#c93a19}label{display:block;font-weight:650;margin-top:12px}label>*{display:block;width:100%;margin-top:4px}
+.hr{display:grid;grid-template-columns:48px 1fr 42px 1.4fr;gap:10px;align-items:center;font-size:16px;margin:6px 0;font-variant-numeric:tabular-nums}.bar{height:14px;background:var(--soft);border-radius:7px;overflow:hidden}.bar i{display:block;height:100%}.hr .n{font-size:14px;line-height:1.2}
+.ph{position:relative;height:min(38vh,320px);background:var(--deep) center/cover}.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(#0008,#0000 45%,#0007)}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px;margin:10px 0}.fc{padding:0 0 10px;overflow:hidden;text-align:left;font-weight:400;display:flex;flex-direction:column}.fc img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#0a2a33}[data-fish].card img{object-fit:contain;background:#0a2a33}.fc>*:not(img){margin:6px 10px 0}.fc b{line-height:1.2}.fc .s{line-height:1.3;margin-top:2px}.fc .lab{align-self:flex-start}
+.fb{width:100%;max-height:340px;object-fit:contain;background:#0a2a33;border-radius:18px;margin-top:12px;display:block}#cv{height:auto;aspect-ratio:1;border-radius:18px;touch-action:none;background:#123;margin:10px 0}.fl{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:14px;border:1.5px solid var(--line);margin:0;cursor:pointer;text-align:center}.fl.p{border-color:var(--hot)}.fl:focus-within{outline:3px solid #ffc53d}input[type=range]{padding:0;border:0}
+</style></head><body>
+<div class="demo" id="demo" hidden>SIMULAZIONE: la posizione non è vera</div>
+<div style="position:relative"><div class="top"><button id="back" hidden>‹ Mappa</button><h1 id="ttl">Pesca Tenerife</h1><button id="voice" aria-pressed="false">Voce no</button><a class="b" href="tel:112">112</a></div>
+<div id="hero"></div><main class="sheet" id="app"></main></div>
+<script src="core.js"></script><script src="geo.js"></script><script src="pesci.js"></script><script src="pesci-dati.js"></script><script src="foto.js"></script><script src="app.js"></script>
+</body></html>
